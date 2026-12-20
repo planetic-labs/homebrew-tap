@@ -1,6 +1,6 @@
 cask "plupo" do
-  version "0.2.1"
-  sha256 "d688431d70b249cf24e36de0ec5e592f16fab87f1cdce7221758dcb89e06231e"
+  version "0.2.2"
+  sha256 "bf122a1d6c3cb90de1a9a0b55367ec38f98d8563da7c5182735fc59576887fd0"
 
   url "https://github.com/planetic-labs/plupo/releases/download/v#{version}/Plupo-universal.dmg"
   name "Plupo"
